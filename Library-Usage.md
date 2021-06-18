@@ -36,13 +36,16 @@ None
 ### Returns
 true if successful, otherwise false
 ***
-
-void	AddMachine ( TargetMachineClass* pMachine );	// optionally called to inform oiler we have a target machine that can be queried
+> **void	AddMachine ( TargetMachineClass* pMachine );**
+```C++
+TheOiler.AddMachine ( &TheMachine );
+```
 ### Description
 Optionally called to inform oiler of the target machine that can be queried
 ### Parameters
-pMachine - must be &TheMachine as per syntax
+pMachine - must be &TheMachine as per example above
 ### Returns
+Nothing
 ***
 
 bool	AddMotor ( uint8_t uiPin1, uint8_t uiPin2, uint8_t uiPin3, uint8_t uiPin4, uint32_t ulSpeed, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS );		// FourPin Stepper version
