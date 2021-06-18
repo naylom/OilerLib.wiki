@@ -5,7 +5,7 @@ There are two precreated objects that the Library user can manipulate as follows
 The primary object of the Library. This exposes the following functions designed to be user by the library user:
 
 ## Operational functions
-bool	On ();
+**bool	On ();**
 ### syntax
 ```C++
 TheOiler.On();
