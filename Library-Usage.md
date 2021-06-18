@@ -42,9 +42,15 @@ bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple );	// Set the pin t
 
 void	SetMotorsBackward ( void );					// Set direction of all motors
 
+***
+
 void	SetMotorsBackward ( uint8_t uiMotorIndex );			// set direction of specified motor
 
+***
+
 void	SetMotorsForward ( void );					// Set direction of all motors
+
+***
 
 void	SetMotorsForward ( uint8_t uiMotorIndex );			// Set direction of specified motor
 
