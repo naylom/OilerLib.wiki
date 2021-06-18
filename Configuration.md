@@ -26,7 +26,7 @@ Change to INPUT if internal Arduino pullups not needed<br>
 #define		**MACHINE_WORK_PIN_SIGNAL**		FALLING<br>
 Signal FALLS when unit completed, change to RISING if that is how target machine works<br>
 
-## Oiler.h
+## OilerLib.h
 The Oiler controls motors and optionally an alert pin. It also reads a sensor per motor to detect work done.<br>
 #define		**MOTOR_WORK_SIGNAL_MODE**	FALLING<br>
 Change in signal when motor output (eg oil seen) is signalled<br>
