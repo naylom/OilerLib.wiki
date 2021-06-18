@@ -65,13 +65,13 @@ else
 ### Description
 Add details of a four pins stepper driver / motor used to pump oil. Tested with ULN2003 driver.
 ### Parameters
-uiPin1 - digital pin number that connects to first stepper driver pin
-uiPin2 - digital pin number that connects to second stepper driver pin
-uiPin3 - digital pin number that connects to third stepper driver pin
-uiPin4 - digital pin number that connects to fourth stepper driver pin
-ulSpeed - speed signals sent to driver in 0.5 millisecond units. 800 seems to work well
-uiWorkPin - digital pin number of sensor that signals when this motor pumps oil
-uiWorkTarget - number of signals from sensor on uiWorkPin after which this motor should be paused
+* uiPin1 - digital pin number that connects to first stepper driver pin
+* uiPin2 - digital pin number that connects to second stepper driver pin
+* uiPin3 - digital pin number that connects to third stepper driver pin
+* uiPin4 - digital pin number that connects to fourth stepper driver pin
+* ulSpeed - speed signals sent to driver in 0.5 millisecond units. 800 seems to work well
+* uiWorkPin - digital pin number of sensor that signals when this motor pumps oil
+* uiWorkTarget - number of signals from sensor on uiWorkPin after which this motor should be paused, if not provided defaults to NUM_MOTOR_WORK_EVENTS 
 ### Returns
 true if successful, otherwise false
 ***
