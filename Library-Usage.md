@@ -84,7 +84,7 @@ if ( TheOiler.AddMotor ( 7, 12 ) == false )
 }
 else
 {
-    // add motor succeeded, relay on pin 7, sensor on pin 12, defaulted to 3 drips
+    // add motor succeeded, relay on pin 7, sensor on pin 12, defaulted  pausing after 3 drips
 }
 ```
 ### Description
