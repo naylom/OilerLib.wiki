@@ -5,9 +5,9 @@ There are two precreated objects that the Library user can manipulate as follows
 The primary object of the Library. This exposes the following functions designed to be user by the library user:
 
 ## Operational functions
-bool	On ();		// Start all motors
+bool	On ();
 ### syntax
-````C++TheOiler.On();````
+```C++TheOiler.On();```
 ### Description
 This will start all added motors<br>
 void	Off ();		// Stop all motors
