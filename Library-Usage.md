@@ -94,9 +94,11 @@ else
 ### Description
 Add details of a 1 pins relay used to drive a dc motor that pumps oil.
 ### Parameters
-* uiPin - digital pin number that connect to the relay
-* uiWorkPin - digital pin number of sensor that signals when this motor pumps oil
-* uiWorkTarget - number of signals from sensor on uiWorkPin after which this motor should be paused, if not provided defaults to NUM_MOTOR_WORK_EVENTS 
+| Parameter | Description |
+|-----------|-------------| 
+| uiPin | digital pin number that connect to the relay |
+| uiWorkPin | digital pin number of sensor that signals when this motor pumps oil |
+| uiWorkTarget | number of signals from sensor on uiWorkPin after which this motor should be paused, if not provided defaults to NUM_MOTOR_WORK_EVENTS |
 ### Returns
 true if successful, otherwise false
 ***
