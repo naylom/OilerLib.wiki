@@ -38,6 +38,7 @@ true if successful, otherwise false
 ***
 
 > **void	AddMachine ( TargetMachineClass\* pMachine );**
+### Example
 ```C++
 TheOiler.AddMachine ( &TheMachine );
 ```
