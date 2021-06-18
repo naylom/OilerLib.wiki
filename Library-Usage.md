@@ -178,25 +178,80 @@ Set direction of the specified motor. Note motors are numbered in the order they
 |-----------|-------------| 
 | uiMotorIndex | zero based index of motor to change |
 ### Returns
+Nothing
 ***
 
-bool	SetStartEventToTargetActiveTime ( uint32_t ulTargetSecs );	// set time target machine (eg lathe) has power to be event that causes motors to restart oiling
+> **bool	SetStartEventToTargetActiveTime ( uint32_t ulTargetSecs );**
+### Example
+```C++
+if ( TheOiler.SetStartEventToTargetActiveTime ( 60 ) == false )
+{
+    // SetStartEventToTargetActiveTime  failed
+}
+else
+{
+    // SetStartEventToTargetActiveTime succeeded, will restart motors after machine being oiled has had power for 60 elapsed seconds
+}
+```
 ### Description
+This requires that AddMachine has been executed before this call and that TheMachine has been configured with a pin that signals when the machine being oiled is powered on. The parameter specifies the number of seconds of powered on time that must elapsed after which a paused pump is restarted.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| ulTargetSecs | Number of seconds to elapse |
 ### Returns
+true if successful, false otherwise
 ***
 
-bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits );		// set amount of work done by target machine ( eg lathe) to be event that causes motors to restart oiling
+> **bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits );**
+### Example
+```C++
+if ( TheOiler.SetStartEventToTargetWork ( 100 ) == false )
+{
+    // SetStartEventToTargetWork failed
+}
+else
+{
+    // SetStartEventToTargetWork succeeded, will restart motors after machine being oiled has completed a further 100 units of work
+}
+```
 ### Description
+This requires that AddMachine has been executed before this call and that TheMachine has been configured with a pin that signals when the machine has completed a unit of work (e.g. a revolution of a spindle on a lathe). The parameter specifies the number of work units that must occur after which a paused pump is restarted.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| ulTargetUnits | Number of work units to occur |
 ### Returns
+true if successful, false otherwise
 ***
 
-bool	SetStartEventToTime ( uint32_t ulElapsedSecs );			// set elapsed time to be event that causes motors to restart oiling
+bool	SetStartEventToTime ( uint32_t ulElapsedSecs );	
+### Example
+```C++
+if ( TheOiler.SetStartEventToTime ( 30 ) == false )
+{
+    // SetStartEventToTime failed
+}
+else
+{
+    // SetStartEventToTime succeeded, will restart motors after machine being oiled has completed a further 100 units of work
+}
+```
+### Description
+This is the simplest form of setting the criteria for restarting paused pumps. It does *NOT* rely on TheMachine and no prior call to AddMachine is required. The parameter specifies the number of seconds of elapsed time that must occur after which a paused pump is restarted.
+### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| ulTargetSecs | Number of seconds to elapse |
+### Returns
+true if successful, false otherwise
+
 ## Query functions
 bool	AllMotorsStopped ( void );					// true if no motors active
 ### Description
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
 ### Returns
 ***
 
