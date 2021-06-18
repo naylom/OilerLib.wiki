@@ -10,14 +10,16 @@ The primary object of the Library. This exposes the following functions designed
 >**bool	On ();**
 ### Example
 ```C++
-TheOiler.On();
+if ( TheOiler.On() == true )
+{
+}
 ```
 ### Description
 This will start all added motors<br>
 ### Parameters
 None
 ### Returns
-Nothing
+true if successful, false otherwise
 ***
 
 > **void	Off ();**
