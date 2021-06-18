@@ -51,90 +51,135 @@ bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple );	// Set the pin t
 ***
 
 void	SetMotorsBackward ( void );					// Set direction of all motors
-
+### Description
+### Parameters
+### Returns
 ***
 
 void	SetMotorsBackward ( uint8_t uiMotorIndex );			// set direction of specified motor
-
+### Description
+### Parameters
+### Returns
 ***
 
 void	SetMotorsForward ( void );					// Set direction of all motors
-
+### Description
+### Parameters
+### Returns
 ***
 
 void	SetMotorsForward ( uint8_t uiMotorIndex );			// Set direction of specified motor
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	SetStartEventToTargetActiveTime ( uint32_t ulTargetSecs );	// set time target machine (eg lathe) has power to be event that causes motors to restart oiling
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits );		// set amount of work done by target machine ( eg lathe) to be event that causes motors to restart oiling
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	SetStartEventToTime ( uint32_t ulElapsedSecs );			// set elapsed time to be event that causes motors to restart oiling
 ## Query functions
 bool	AllMotorsStopped ( void );					// true if no motors active
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsIdle ();							// true if all motors are paused waiting for event to start again
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsOff ( void );							// true if system is off
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsOiling ( void );						// true if at least one motor is running (ie pumping oil)
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsMonitoringTargetPower ( void );				// true if oiling starts as a result of target machine having power for configured seconds
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsMonitoringTargetWork ( void );				// true if monitoring target machine completing configured units of work (e.g. number of revs of lathe spindle)
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsMonitoringTime ( void );					// true if oiling starts as a result of configured number of seconds elapsing
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	IsMotorRunning ( uint8_t uiMotorNum );				// true if specified motor is running
-
+### Description
+### Parameters
+### Returns
 ***
 
 uint16_t	GetMotorWorkCount ( uint8_t uiMotorNum );		// get number of work units (oil drips) seen from specified motor since last told to start
-
+### Description
+### Parameters
+### Returns
 ***
 
 uint32_t	GetTimeOilerIdle ( void );				// returns time in seconds the Oiler has been idle (all motors off)
-
+### Description
+### Parameters
+### Returns
 ***
 
 uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex );	// returns time in seconds since motor started
+### Description
+### Parameters
+### Returns
 # TheMachine
 
 This object is created but its use is optional. It is only needed if the machine being oiled can provide signals about its state. It exposes the following functions designed to be used by the library user:
 ## Operational functions
 bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget );
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool			SetActiveTimeTarget ( uint32_t ulTargetSecs );
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool			SetWorkTarget ( uint32_t ulTargetUnits );
-
+### Description
+### Parameters
+### Returns
 ## Query functions
 uint32_t		GetActiveTime ( void );						// Active time in secs since oiler stopped
-
+### Description
+### Parameters
+### Returns
 ***
 
 uint32_t		GetWorkUnits ( void );						// number of work units since oiler stopped
-
+### Description
+### Parameters
+### Returns
