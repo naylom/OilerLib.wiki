@@ -25,12 +25,16 @@ true if successful, false otherwise
 > **void	Off ();**
 ### Example
 ```C++
-TheOiler.Off();
+if ( TheOiler.Off() == true )
+{
+}
 ```
 ### Description
 This will stop all added motors<br>
 ### Parameters
+None
 ### Returns
+true if successful, otherwise false
 ***
 
 void	AddMachine ( TargetMachineClass* pMachine );	// optionally called to inform oiler we have a target machine that can be queried
