@@ -21,23 +21,33 @@ Nothing
 ***
 
 void	Off ();		// Stop all motors
-
+### Description
+### Parameters
+### Returns
 ***
 
 void	AddMachine ( TargetMachineClass* pMachine );	// optionally called to inform oiler we have a target machine that can be queried
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	AddMotor ( uint8_t uiPin1, uint8_t uiPin2, uint8_t uiPin3, uint8_t uiPin4, uint32_t ulSpeed, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS );		// FourPin Stepper version
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	AddMotor ( uint8_t uiPin, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS );		// 1 pin relay version
-
+### Description
+### Parameters
+### Returns
 ***
 
 bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple );	// Set the pin to be signalled when oiling is delayed.
-
+### Description
+### Parameters
+### Returns
 ***
 
 void	SetMotorsBackward ( void );					// Set direction of all motors
