@@ -6,7 +6,10 @@ The primary object of the Library. This exposes the following functions designed
 
 ## Operational functions
 bool	On ();		// Start all motors
-
+### syntax
+````C++TheOiler.On();````
+### Description
+This will start all added motors<br>
 void	Off ();		// Stop all motors
 
 void	AddMachine ( TargetMachineClass* pMachine );	// optionally called to inform oiler we have a target machine that can be queried
