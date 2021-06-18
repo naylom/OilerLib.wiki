@@ -190,7 +190,7 @@ if ( TheOiler.SetStartEventToTargetActiveTime ( 60 ) == false )
 }
 else
 {
-    // SetStartEventToTargetActiveTime succeeded, will restart motors after machine being oiled has had power for 60 elapsed seconds
+    // SetStartEventToTargetActiveTime succeeded, will restart paused motors after machine being oiled has had power for 60 elapsed seconds
 }
 ```
 ### Description
@@ -212,7 +212,7 @@ if ( TheOiler.SetStartEventToTargetWork ( 100 ) == false )
 }
 else
 {
-    // SetStartEventToTargetWork succeeded, will restart motors after machine being oiled has completed a further 100 units of work
+    // SetStartEventToTargetWork succeeded, will restart paused motors after machine being oiled has completed a further 100 units of work
 }
 ```
 ### Description
@@ -234,7 +234,7 @@ if ( TheOiler.SetStartEventToTime ( 30 ) == false )
 }
 else
 {
-    // SetStartEventToTime succeeded, will restart motors after machine being oiled has completed a further 100 units of work
+    // SetStartEventToTime succeeded, will restart paused motors after 30 seconds elapse
 }
 ```
 ### Description
