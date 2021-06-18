@@ -37,7 +37,7 @@ None
 true if successful, otherwise false
 ***
 
-> **void	AddMachine ( TargetMachineClass* pMachine );**
+> **void	AddMachine ( TargetMachineClass\* pMachine );**
 ```C++
 TheOiler.AddMachine ( &TheMachine );
 ```
