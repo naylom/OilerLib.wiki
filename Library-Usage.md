@@ -7,7 +7,8 @@ The primary object of the Library. This exposes the following functions designed
 ## Operational functions
 bool	On ();
 ### syntax
-```C++TheOiler.On();```
+```C++
+TheOiler.On();```
 ### Description
 This will start all added motors<br>
 void	Off ();		// Stop all motors
