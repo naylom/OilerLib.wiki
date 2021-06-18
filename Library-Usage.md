@@ -103,7 +103,7 @@ Add details of a 1 pins relay used to drive a dc motor that pumps oil.
 true if successful, otherwise false
 ***
 
-bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple );	// Set the pin to be signalled when oiling is delayed.
+> **bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple );**
 ### Example
 ```C++
 if ( TheOiler.SetAlert  ( 9, 3 ) == false )
@@ -126,16 +126,27 @@ Set the pin to be signalled when oiling is delayed. If a motor has still not met
 true if successful, otherwise false
 ***
 
-void	SetMotorsBackward ( void );					// Set direction of all motors
+> **void	SetMotorsBackward ( void );**
+### Example
+```C++
+TheOiler.SetMotorsBackward ();
+```
 ### Description
+Set direction of all motors. Does nothing on a relay based motor which is simply on or off
 ### Parameters
+None
 ### Returns
+Nothing
 ***
-
-void	SetMotorsBackward ( uint8_t uiMotorIndex );			// set direction of specified motor
+> **void	SetMotorsBackward ( uint8_t uiMotorIndex );**			// set direction of specified motor
 ### Description
+Set direction of the specified motor. Note motors are numbered in the order they were added using the AddMotor function. The first motor starts at index 0.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| uiMotorIndex | zero based index of motor to change |
 ### Returns
+Nothing
 ***
 
 void	SetMotorsForward ( void );					// Set direction of all motors
