@@ -15,7 +15,9 @@ TheOiler.On();
 ### Description
 This will start all added motors<br>
 ### Parameters
-None<br>
+None
+### Returns
+Nothing
 ***
 
 void	Off ();		// Stop all motors
