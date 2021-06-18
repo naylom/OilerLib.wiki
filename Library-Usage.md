@@ -8,7 +8,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 
 >**bool	On ();**
-### syntax
+### Example
 ```C++
 TheOiler.On();
 ```
@@ -20,15 +20,22 @@ None
 Nothing
 ***
 
-void	Off ();		// Stop all motors
+> **void	Off ();**
+### Example
+```C++
+TheOiler.Off();
+```
 ### Description
+This will stop all added motors<br>
 ### Parameters
 ### Returns
 ***
 
 void	AddMachine ( TargetMachineClass* pMachine );	// optionally called to inform oiler we have a target machine that can be queried
 ### Description
+Optionally called to inform oiler of the target machine that can be queried
 ### Parameters
+pMachine - must be &TheMachine as per syntax
 ### Returns
 ***
 
