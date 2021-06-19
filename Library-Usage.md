@@ -225,7 +225,7 @@ This requires that AddMachine has been executed before this call and that TheMac
 true if successful, false otherwise
 ***
 
-bool	SetStartEventToTime ( uint32_t ulElapsedSecs );	
+> **bool	SetStartEventToTime ( uint32_t ulElapsedSecs );**	
 ### Example
 ```C++
 if ( TheOiler.SetStartEventToTime ( 30 ) == false )
@@ -247,30 +247,83 @@ This is the simplest form of setting the criteria for restarting paused pumps. I
 true if successful, false otherwise
 
 ## Query functions
-bool	AllMotorsStopped ( void );					// true if no motors active
+> **bool	AllMotorsStopped ( void );**	
+### Example
+```C++
+if ( TheOiler.AllMotorsStopped() == false )
+{
+    // at least one motor is running
+}
+else
+{
+    // all motors are not moving
+}
+```
 ### Description
+Checks if all motors are currently not running, says nothing about whether Oiler will restart them
 ### Parameters
-| Parameter | Description |
-|-----------|-------------| 
+None
 ### Returns
+true if all motors are not running, false otherwise
+***
+> **bool	IsIdle ();**
+### Example
+```C++
+if ( TheOiler.IsIdle () == true )
+{
+    // The Oiler is in Idle state waiting for a wake up event to restart motor(s)
+}
+else
+{
+    // The Oiler is either Off or Oiling
+}
+```
+### Description
+Checks the internal state of TheOiler. Idle implies all motors are not running but will restart when wake up event occurs
+### Parameters
+None
+### Returns
+true if internal state is Idle, else false which could mean the Oiler is Off or Oiling.
 ***
 
-bool	IsIdle ();							// true if all motors are paused waiting for event to start again
+> bool	**IsOff ( void );**
+### Example
+```C++
+if ( TheOiler.IsOff () == true )
+{
+    // The Oiler is in Off state
+}
+else
+{
+    // The Oiler is either Idle or Oiling
+}
+```
 ### Description
+Checks the internal state of TheOiler. Off implies all motors are not running and will not restart until On() call is made.
 ### Parameters
+None
 ### Returns
-***
-
-bool	IsOff ( void );							// true if system is off
-### Description
-### Parameters
-### Returns
+true if the Oiler is in Off state, else false which implies it is either Idle or Oiling
 ***
 
 bool	IsOiling ( void );						// true if at least one motor is running (ie pumping oil)
+### Example
+```C++
+if ( TheOiler.IsOiling () == true )
+{
+    // The Oiler is in Oiling state waiting with at least one motor moving
+}
+else
+{
+    // The Oiler is either Off or Idle which implies no pump should be moving
+}
+```
 ### Description
+Checks the internal state of TheOiler. Oiling implies at least one motor is running.
 ### Parameters
+None
 ### Returns
+true if the Oiler is in Oiling state, else false which implies it is either Idle or Off
 ***
 
 bool	IsMonitoringTargetPower ( void );				// true if oiling starts as a result of target machine having power for configured seconds
