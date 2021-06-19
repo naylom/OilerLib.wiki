@@ -2,7 +2,7 @@ There are two precreated objects that the Library user can manipulate as follows
 
 # TheOiler
 
-The primary object of the Library. This exposes the following functions designed to be used by the library user:
+The primary object of the Library. This exposes the following functions designed to be called by the library user:
 
 ## Operational functions
 ***
