@@ -286,7 +286,7 @@ None
 true if internal state is Idle, else false which could mean the Oiler is Off or Oiling.
 ***
 
-> bool	**IsOff ( void );**
+> **bool	IsOff ( void );**
 ### Example
 ```C++
 if ( TheOiler.IsOff () == true )
@@ -306,7 +306,7 @@ None
 true if the Oiler is in Off state, else false which implies it is either Idle or Oiling
 ***
 
-bool	IsOiling ( void );						// true if at least one motor is running (ie pumping oil)
+> **bool	IsOiling ( void );**
 ### Example
 ```C++
 if ( TheOiler.IsOiling () == true )
@@ -326,74 +326,228 @@ None
 true if the Oiler is in Oiling state, else false which implies it is either Idle or Off
 ***
 
-bool	IsMonitoringTargetPower ( void );				// true if oiling starts as a result of target machine having power for configured seconds
+> **bool	IsMonitoringTargetPower ( void );**
+### Example
+```C++
+if ( TheOiler.IsMonitoringTargetPower () == true )
+{
+    // The Oiler is using elapsed seconds of the target machine (e.g. lathe) having power to determine when to restart paused pump motors
+}
+else
+{
+    // The Oiler using other wake up events to determine when to restart paused pump motors
+}
+```
 ### Description
+Checks if the wake up event that causes motors to be restarted is set to be when the the target machine (ie the machine being oiled) has had power for a configured number of seconds. Note the system starts counting seconds of target machine power when the motor is paused. If the target machine is powered off, counting stops and is restarted when power is turned back on.
 ### Parameters
+None
 ### Returns
+true if oiling starts as a result of target machine having power for configured seconds, else false.
 ***
 
-bool	IsMonitoringTargetWork ( void );				// true if monitoring target machine completing configured units of work (e.g. number of revs of lathe spindle)
+> **bool	IsMonitoringTargetWork ( void );**
+### Example
+```C++
+if ( TheOiler.IsMonitoringTargetWork () == true )
+{
+    // The Oiler is using work done by the target machine (e.g. lathe) to determine when to restart paused pump motors
+}
+else
+{
+    // The Oiler using other wake up events to determine when to restart paused pump motors
+}
+```		
 ### Description
+true if monitoring target machine completing configured units of work (e.g. number of revs of lathe spindle)
+Checks if the wake up event that causes motors to be restarted is set to be when the the target machine (ie the machine being oiled) has completeda configured number of works units, for a lathe this could be spindle revolutions. Note the system starts work units of the target machine when the motor is paused.
 ### Parameters
+None
 ### Returns
+true if oiling starts as a result of target machine completing work, else false.
 ***
 
-bool	IsMonitoringTime ( void );					// true if oiling starts as a result of configured number of seconds elapsing
+> **bool	IsMonitoringTime ( void );**
+### Example
+```C++
+if ( TheOiler.IsMonitoringTime () == true )
+{
+    // The Oiler is using elapsed time to determine when to restart paused pump motors
+}
+else
+{
+    // The Oiler using other wake up events to determine when to restart paused pump motors
+}
+```		
 ### Description
+This is the basic mode of the Oiler and does not require inputs from the machine being oiled. After a motor has completed oiling and is paused, in this mode the Oiler waits a configured number of seconds and restarts the motor.
 ### Parameters
+None
 ### Returns
+true if oiling starts as a result of configured number of seconds elapsing, else false.
 ***
 
-bool	IsMotorRunning ( uint8_t uiMotorNum );				// true if specified motor is running
+> **bool	IsMotorRunning ( uint8_t uiMotorNum );**
+### Example
+```C++
+if ( TheOiler.IsMotorRunning () == true )
+{
+    // The specified motor is running
+}
+else
+{
+    //  Either the specified motor is running or the motor number provided was invalid
+}
+```	
 ### Description
+Checks if the specified motor is running. Motors are indexed, starting at 0, in the order they are added to TheOiler so the first motor is number 0 and the second number 1 etc.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| uiMotorNum | number of motor to check |
 ### Returns
+true if the specified motor is running , else false
 ***
 
-uint16_t	GetMotorWorkCount ( uint8_t uiMotorNum );		// get number of work units (oil drips) seen from specified motor since last told to start
+> **uint16_t	GetMotorWorkCount ( uint8_t uiMotorNum );**
+### Example
+```C++
+uint16_t uiCount = TheOiler.GetMotorWorkCount ( 1 );     // Get #drips second motor has seen
+```	
 ### Description
+This returns the number of work units (ie oil drips) the specified motor has seen since the motor was restarted. Note that motors are numbered in the order they are added to the Oiler with the first motor being index 0 and the second being 1 etc.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| uiMotorNum  | number of motor to check |
 ### Returns
+The number of work units (oil drips) seen from specified motor since last told to start.
 ***
 
-uint32_t	GetTimeOilerIdle ( void );				// returns time in seconds the Oiler has been idle (all motors off)
+> **uint32_t	GetTimeOilerIdle ( void );**
+### Example
+```C++
+uint32_t ulIdleSecs = TheOiler.GetTimeOilerIdle ();     // Get time Oiler has not been oiling
+```	
 ### Description
+Get the time, in seconds, that the Oiler has been in Idle mode, i.e. all motors not running
 ### Parameters
+None
 ### Returns
+Time in seconds the Oiler has been idle 
 ***
 
-uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex );	// returns time in seconds since motor started
+> **uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex );**
+### Example
+```C++
+uint32_t ulRunningSecs = TheOiler.GetTimeSinceMotorStarted ( 1 );     // Get time second motor has been running
+```	
 ### Description
+Get time in seconds that the specified motor has been running. Note this is the time since it was last restarted. Note that motors are indexed in the order they are added to the Oiler with the first motor being index 0 and the second being 1 etc.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+|uiMotorIndex |number of motor to check|
 ### Returns
+Time in seconds since motor started
 # TheMachine
 
 This object is created but its use is optional. It is only needed if the machine being oiled can provide signals about its state. It exposes the following functions designed to be used by the library user:
 ## Operational functions
-bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget );
+> **bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget );**
+### Example
+```C++
+// Configure TheMachine to get lathe power signal on Pin 2, revolution complete signal on Pin 3, if using lathe power restart motors after 60 seconds
+// if using lathe work, restart motors after 100 spindle revolutions
+if ( TheMachine.AddFeatures ( 2, 3, 60, 200 ) == true )
+{
+    // The configuration was accepted.
+}
+else
+{
+    // The configuration failed.
+}
+```	
 ### Description
+The call is used to configure TheMachine with which pins provide machine (e.g. lathe) input and what threshholds are used to restart motors when using these inputs to wake up the Oiler. The two inputs are machine has power and machine has done a unit of work (e.g. a spindle revolution). If the machine being oiled only supports one of these two inputs the other one should have its pin number set to NOT_A_PIN.<br>
+This function should called successfully before calling TheOiler.AddMachine().
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+|uiActivePin| digital pin that is HIGH when machine is powered on|
+|uiWorkPin| digital pin that pulses HIGH when work unit is done|
+|uiActiveUnitTarget| number of seconds of power after which machine is ready to be oiled|
+|uiWorkUnitTarget | number of units of work after which machine is ready to be oiled|
 ### Returns
+true if configuration accepted, else false
 ***
 
-bool			SetActiveTimeTarget ( uint32_t ulTargetSecs );
+> **bool			SetActiveTimeTarget ( uint32_t ulTargetSecs );**
+### Example
+```C++
+// change the configuration of TheMachine to restart motors after 120 seconds of machine being powered on
+if ( TheMachine.SetActiveTimeTarget  ( 120 ) == true )
+{
+    // The configuration was accepted.
+}
+else
+{
+    // The configuration failed.
+}
+```	
 ### Description
+This updates the configuration of TheMachine to a new time threshold.
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+|ulTargetSecs | new number of seconds |
 ### Returns
+true if successful, else false
 ***
 
-bool			SetWorkTarget ( uint32_t ulTargetUnits );
+> **bool			SetWorkTarget ( uint32_t ulTargetUnits );**
+### Example
+```C++
+// change the configuration of TheMachine to restart motors after 300 revs of spindle
+if ( TheMachine.SetWorkTarget ( 300 ) == true )
+{
+    // The configuration was accepted.
+}
+else
+{
+    // The configuration failed.
+}
+```	
 ### Description
+This updates the configuration of TheMachine to a new work threshold
 ### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+|ulTargetUnits |new number of work units|
 ### Returns
+true if successful, else false
 ## Query functions
-uint32_t		GetActiveTime ( void );						// Active time in secs since oiler stopped
+> **uint32_t		GetActiveTime ( void );**
+### Example
+```C++
+uint32_t ulActiveSecs = TheMachine.GetActiveTime ();     // Get time power has been on
+```
 ### Description
+Returns the time, in seconds, that the machine has had powered turned on since this motors stopped oiling.
 ### Parameters
+None
 ### Returns
+Active time in secs since oiler stopped
 ***
 
-uint32_t		GetWorkUnits ( void );						// number of work units since oiler stopped
+> **uint32_t		GetWorkUnits ( void );**
+### Example
+```C++
+uint32_t ulWorkUnits = TheMachine.GetWorkUnits  ();     // Get units of work done by the machine
+```
 ### Description
+Returns the number of work units (eg revolutions of lathe spindle) since the motors stopped running.
 ### Parameters
+None
 ### Returns
+Number of work units since oiler stopped
