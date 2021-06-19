@@ -2,7 +2,7 @@ Welcome to the OilerLib wiki!
 
 This repository holds the code for an Arduino library and example sketches that use it. The library uses a set of c++ objects to implement an oiling system. The intent has been to make the implementation generic and applicable to many circumstances although the first target implementation will be for a metal lathe.
 
-Concepts 
+Concepts  
 When started the Oiler will turn on the configured motors and pause each one when its expected (per motor) output is complete. Once paused the motor will remain idle until a wake up event occurs. The basic wakeup event is simply a time threshold. Optionally the system can capture information from the machine being oiled and use this to schedule other wakeup events. The machine being oiled is represented by an object referred to as TheMachine. The user can configure this object with uo to two input signals. One identifies if the machine being oiled is powered on and the other that the machine is doing work, in the first implementation of this library to oil a metal lathe, this work will be revolutions of the lathe spindle. If TheMachine is configured then the Oiler can also restart the pump motors when the machine has been powered on for a set amount of time or when it has completed a configured amount of work - in our example a number of revolutions.<br>
 
 The library is constructed so that it will perform its work in the background and once set running the user does not need to make any regulars calls to ensure progress. This leaves the user free to make whatever use of the arduino loop for other functionality<br>.
