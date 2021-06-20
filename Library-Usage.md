@@ -139,7 +139,7 @@ else
 }
 ```
 ### Description
-Sets the level of the pin used to alert when oiling is delayed. 
+Sets the level of the pin used to alert when oiling is delayed. If this is not called the default is HIGH.
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
