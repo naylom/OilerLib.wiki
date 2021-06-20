@@ -126,6 +126,28 @@ Set the pin to be signalled when oiling is delayed. If a motor has still not met
 true if successful, otherwise false
 ***
 
+> **bool	SetAlertLevel ( uint8_t uiLevel );**
+### Example
+```C++
+if ( TheOiler.SetAlertLevel  ( LOW ) == false )
+{
+    // SetAlertLevel failed
+}
+else
+{
+    // Set Alert succeeded, will now signal LOW when in error state
+}
+```
+### Description
+Sets the level of the pin used to alert when oiling is delayed. 
+### Parameters
+| Parameter | Description |
+|-----------|-------------| 
+| uiLevel | HIGH or LOW |
+### Returns
+true if successful, otherwise false
+***
+
 > **void	SetMotorsBackward ( void );**
 ### Example
 ```C++
@@ -187,7 +209,7 @@ Nothing
 // set the pin attached to the sensor used with motor 2 to INPUT_PULLUP
 if ( TheOiler.SetMotorWorkPinMode( 2, INPUT_PULLUP ) == false )
 {
-    // SetMotorWorkPinModefailed
+    // SetMotorWorkPinMode failed
 }
 else
 {
