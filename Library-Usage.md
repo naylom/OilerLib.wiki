@@ -67,28 +67,8 @@ This object is created but its use is optional. It is only needed if the machine
 ***
 > [bool			SetWorkTarget ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetWorkTarget-(-uint32_t-ulTargetUnits-))
 ***
-> **bool			SetActivePinMode ( uint8_t uiMode );**
-### Example
-```C++
-if ( TheMachine.SetActivePinMode ( INPUT) == true )
-{
-    // The configuration was accepted.
-}
-else
-{
-    // The configuration failed.
-}
-```	
-### Description
-This sets the pinMode of the input pin that is configured to receive a signal from the target machine when it has power. Valid options for uiMode are INPUT or INPUT_PULLUP. If this function is not called the default is INPUT_PULLUP. This is best called before TheMachine is used in a TheOiler.AddMachine() call.
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-|uiMode|pinMode to be used|
-### Returns
-true if successful, else false
+> [bool			SetActivePinMode ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActivePinMode-(-uint8_t-uiMode-))
 ***
-
 > **bool			SetWorkPinMode ( uint8_t uiMode );**
 ### Example
 ```C++
