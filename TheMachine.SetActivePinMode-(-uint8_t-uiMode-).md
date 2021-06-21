@@ -1,7 +1,7 @@
 > **bool			SetActivePinMode ( uint8_t uiMode );**
 ### Example
 ```C++
-if ( TheMachine.SetActivePinMode ( INPUT) == true )
+if ( TheMachine.SetActivePinMode ( INPUT ) == true )
 {
     // The configuration was accepted.
 }
