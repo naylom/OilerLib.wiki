@@ -20,6 +20,6 @@ There are functions to set whether these input pins are used in INPUT or INPUT_P
 ## OilerLib
 The Oiler controls motors and optionally an alert pin. It also reads a sensor per motor to detect work done.<br> There are functions to set the mode of the motor sensors input pins, you can also change whether the ALert pin goes HIGH or LOW when in alert state. Please see the [API documentation](https://github.com/naylom/OilerLib/wiki/Library-Usage).
 
-The sensors that detect if oil has dripped can potentially give multiple readings for a single drip. To prevent erroneous readings the code ignores readings that occur within a specified tolerance. This tolerance is configured in OilerLib.h
+The sensors that detect if oil has dripped can potentially give multiple readings for a single drip. To prevent erroneous readings the code ignores readings that occur within a specified tolerance. This tolerance is configured in OilerLib.h<br>
 #define		**DEBOUNCE_THRESHOLD**			150UL<br>
 Value in milliseconds, increase if drip sensor is registering too many drips per single drip<br>
