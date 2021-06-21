@@ -14,7 +14,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	AddMotor ( uint8_t uiPin1, uint8_t uiPin2, uint8_t uiPin3, uint8_t uiPin4, uint32_t ulSpeed, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMotor-(-uint8_t-uiPin1,-uint8_t-uiPin2,-uint8_t-uiPin3,-uint8_t-uiPin4,-uint32_t-ulSpeed,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
 ***
-> [bool	AddMotor ( uint8_t uiPin, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.bool-AddMotor-(-uint8_t-uiPin,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
+> [bool	AddMotor ( uint8_t uiPin, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMotor-(-uint8_t-uiPin,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
 ***
 > [bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlert-(-uint8_t-uiAlertPin,-uint32_t-uiAlertMultiple-))
 ***
