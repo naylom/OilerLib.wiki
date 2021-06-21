@@ -63,29 +63,8 @@ This object is created but its use is optional. It is only needed if the machine
 ## Operational functions
 > [bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget )](https://github.com/naylom/OilerLib/wiki/TheMachine.AddFeatures-(-uint8_t-uiActivePin,-uint8_t-uiWorkPin,-uint8_t-uiActiveUnitTarget,-uint8_t-uiWorkUnitTarget-))
 ***
-> **bool			SetActiveTimeTarget ( uint32_t ulTargetSecs );**
-### Example
-```C++
-// change the configuration of TheMachine to restart motors after 120 seconds of machine being powered on
-if ( TheMachine.SetActiveTimeTarget  ( 120 ) == true )
-{
-    // The configuration was accepted.
-}
-else
-{
-    // The configuration failed.
-}
-```	
-### Description
-This updates the configuration of TheMachine to a new time threshold.
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-|ulTargetSecs | new number of seconds |
-### Returns
-true if successful, else false
+> [bool			SetActiveTimeTarget ( uint32_t ulTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActiveTimeTarget-(-uint32_t-ulTargetSecs-))
 ***
-
 > **bool			SetWorkTarget ( uint32_t ulTargetUnits );**
 ### Example
 ```C++
