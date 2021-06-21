@@ -1,13 +1,13 @@
 > **bool	IsMotorRunning ( uint8_t uiMotorNum );**
 ### Example
 ```C++
-if ( TheOiler.IsMotorRunning () == true )
+if ( TheOiler.IsMotorRunning ( 1 ) == true )
 {
-    // The specified motor is running
+    // The second added motor is running
 }
 else
 {
-    //  Either the specified motor is running or the motor number provided was invalid
+    //  Either the specified motor is not running or the motor number provided was invalid
 }
 ```	
 ### Description
