@@ -28,7 +28,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [void	SetMotorsForward ( uint8_t uiMotorIndex )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorsForward-(-uint8_t-uiMotorIndex-))
 ***
-> [bool SetMotorSensorDebounce ( uint8_t uiMotorIndex, uint16_t uiDelayms )]
+> [bool SetMotorSensorDebounce ( uint8_t uiMotorIndex, uint16_t uiDelayms )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorSensorDebounce-(-uint8_t-uiMotorIndex,-uint16_t-uiDelayms-))
 ***
 > [bool	SetMotorWorkPinMode( uint8_t uiMotorIndex, uint8_t uiMode)](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorWorkPinMode(-uint8_t-uiMotorIndex,-uint8_t-uiMode))
 ***
