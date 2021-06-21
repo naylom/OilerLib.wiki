@@ -56,19 +56,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [uint32_t	GetTimeOilerIdle ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetTimeOilerIdle-(-void-))
 ***
-> **uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex );**
-### Example
-```C++
-uint32_t ulRunningSecs = TheOiler.GetTimeSinceMotorStarted ( 1 );     // Get time second motor has been running
-```	
-### Description
-Get time in seconds that the specified motor has been running. Note this is the time since it was last restarted. Note that motors are indexed in the order they are added to the Oiler with the first motor being index 0 and the second being 1 etc.
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-|uiMotorIndex |number of motor to check|
-### Returns
-Time in seconds since motor started
+> [uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetTimeSinceMotorStarted-(-uint8_t-uiMotorIndex-))
 # TheMachine
 
 This object is created but its use is optional. It is only needed if the machine being oiled can provide signals about its state. It exposes the following functions designed to be used by the library user:
