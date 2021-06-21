@@ -46,7 +46,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	IsMonitoringTargetPower ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.IsMonitoringTargetPower-(-void-))
 ***
-> bool	IsMonitoringTargetWork ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.IsMonitoringTargetWork-(-void-))
+> [bool	IsMonitoringTargetWork ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.IsMonitoringTargetWork-(-void-))
 ***
 > **bool	IsMonitoringTime ( void );**
 ### Example
