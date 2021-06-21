@@ -20,18 +20,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	SetAlertLevel ( uint8_t uiLevel )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlertLevel-(-uint8_t-uiLevel-))
 ***
-
-> **void	SetMotorsBackward ( void );**
-### Example
-```C++
-TheOiler.SetMotorsBackward ();                   // Set all motors added moving backwards
-```
-### Description
-Set direction of all motors. Does nothing on a relay based motor which is simply on or off
-### Parameters
-None
-### Returns
-Nothing
+> [void	SetMotorsBackward ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorsBackward-(-void-))
 ***
 > **void	SetMotorsBackward ( uint8_t uiMotorIndex );**
 ### Example
