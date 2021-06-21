@@ -14,7 +14,7 @@ The primary object of the Library. This exposes the following functions designed
 
 ***
 
-> void	AddMachine ( TargetMachineClass\* pMachine );
+> [void AddMachine ( TargetMachine* pMachine)](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMachine-(-TargetMachineClass*-pMachine-));
 
 ***
 
