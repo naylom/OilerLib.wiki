@@ -61,7 +61,7 @@ The primary object of the Library. This exposes the following functions designed
 
 This object is created but its use is optional. It is only needed if the machine being oiled can provide signals about its state. It exposes the following functions designed to be used by the library user:
 ## Operational functions
-> [bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget )][x](https://github.com/naylom/OilerLib/wiki/TheMachine.AddFeatures-(-uint8_t-uiActivePin,-uint8_t-uiWorkPin,-uint8_t-uiActiveUnitTarget,-uint8_t-uiWorkUnitTarget-))
+> [bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget )](https://github.com/naylom/OilerLib/wiki/TheMachine.AddFeatures-(-uint8_t-uiActivePin,-uint8_t-uiWorkPin,-uint8_t-uiActiveUnitTarget,-uint8_t-uiWorkUnitTarget-))
 ***
 > **bool			SetActiveTimeTarget ( uint32_t ulTargetSecs );**
 ### Example
