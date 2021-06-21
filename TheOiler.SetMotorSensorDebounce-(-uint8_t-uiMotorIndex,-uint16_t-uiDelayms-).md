@@ -4,11 +4,11 @@ tbd> **bool	SetMotorSensorDebounce ( uint8_t uiMotorIndex, uint16_t uiDelayms );
 // Set the debounce threshold to 100 ms for the sensor associated with the second motor
 if ( TheOiler.SetMotorSensorDebounce ( 1, 100 ) == false )
 {
-    // Set Alert failed
+    // Set debounce failed
 }
 else
 {
-    // Set Alert succeeded, output signal on pin 9, use a multiple of 3
+    // Set debounbce succeeded
 }
 ```
 ### Description
