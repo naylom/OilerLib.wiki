@@ -1,7 +1,7 @@
 > **bool			SetWorkPinMode ( uint8_t uiMode );**
 ### Example
 ```C++
-if ( TheMachine.SetWorkPinMode ( INPUT) == true )
+if ( TheMachine.SetWorkPinMode ( INPUT ) == true )
 {
     // The configuration was accepted.
 }
