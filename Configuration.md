@@ -10,15 +10,15 @@ Use free digital pins for the two optional inputs from the machine being oiled.<
 ### Alert signal
 Use any unused digital pin
 ## Software Configuration
-There are several places the functionality of the the example sketch and Oiler system can be changed / tweaked as follows:
+There are several ways the functionality of the the Oiler system can be changed / tweaked as follows:
 
 ## TargetMachine
 TheMachine represents the target machine being oiled. It is optional and does not need to be used. When in use it captures signals on two pins, one pin is used to determine work done (in a lathe example this is used to indicate complete spindle revolutions using the ouput from a rotary encoder), the other pin is used to determine time the TargetMachine is powered on. The second is a less sophisticated version of the first and it is not necessary to implement both.
 
-There are functions to set whether these input pins are used in INPUT or INPUT_PULLUP mode, please see the API docuemntation.
+There are functions to set whether these input pins are used in INPUT or INPUT_PULLUP mode, please see the [API documentation](https://github.com/naylom/OilerLib/wiki/Library-Usage).
 
 ## OilerLib
-The Oiler controls motors and optionally an alert pin. It also reads a sensor per motor to detect work done.<br> There are functions to set the mode of the motor sensors input pins, you can also change whether the ALert pin goes HIGH or LOW when in alert state. Please see the API documentation.
+The Oiler controls motors and optionally an alert pin. It also reads a sensor per motor to detect work done.<br> There are functions to set the mode of the motor sensors input pins, you can also change whether the ALert pin goes HIGH or LOW when in alert state. Please see the [API documentation](https://github.com/naylom/OilerLib/wiki/Library-Usage).
 
 The sensors that detect if oil has dripped can potentially give multiple readings for a single drip. To prevent erroneous readings the code ignores readings that occur within a specified tolerance. This tolerance is configured in OilerLib.h
 #define		**DEBOUNCE_THRESHOLD**			150UL<br>
