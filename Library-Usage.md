@@ -34,13 +34,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetWork-(-uint32_t-ulTargetUnits-))
 ***
-> **bool	SetStartEventToTime ( uint32_t ulElapsedSecs );**
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-| ulTargetSecs | Number of seconds to elapse |
-### Returns
-true if successful, false otherwise
+> [bool	SetStartEventToTime ( uint32_t ulElapsedSecs )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTime-(-uint32_t-ulElapsedSecs-))
 ## Query functions
 > **bool	AllMotorsStopped ( void );**	
 ### Example
