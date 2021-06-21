@@ -26,21 +26,8 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [void	SetMotorsForward ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorsForward-(-void-))
 ***
-> **void	SetMotorsForward ( uint8_t uiMotorIndex );**
-### Example
-```C++
-TheOiler.SetMotorsForward ( 2 );                   // Set third motor added moving forwards
-```
-### Description
-Set direction of the specified motor. Note motors are numbered in the order they were added using the AddMotor function. The first motor starts at index 0.
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-| uiMotorIndex | zero based index of motor to change |
-### Returns
-Nothing
+> [void	SetMotorsForward ( uint8_t uiMotorIndex )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorsForward-(-uint8_t-uiMotorIndex-))
 ***
-
 > **bool	SetMotorWorkPinMode( uint8_t uiMotorIndex, uint8_t uiMode);**	
 ### Example
 ```C++
