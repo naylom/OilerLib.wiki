@@ -14,19 +14,8 @@ The primary object of the Library. This exposes the following functions designed
 
 ***
 
-> **void	AddMachine ( TargetMachineClass\* pMachine );**
-### Example
-```C++
-TheOiler.AddMachine ( &TheMachine );
-```
-### Description
-Optionally called to inform oiler of the target machine that can be queried
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-|pMachine | must be &TheMachine as per example above |
-### Returns
-Nothing
+> void	AddMachine ( TargetMachineClass\* pMachine );
+
 ***
 
 > **bool	AddMotor ( uint8_t uiPin1, uint8_t uiPin2, uint8_t uiPin3, uint8_t uiPin4, uint32_t ulSpeed, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS );**
