@@ -10,19 +10,8 @@ The primary object of the Library. This exposes the following functions designed
 >[bool On()](https://github.com/naylom/OilerLib/wiki/TheOiler.On())
 ***
 
-> **void	Off ();**
-### Example
-```C++
-if ( TheOiler.Off() == true )
-{
-}
-```
-### Description
-This will stop all added motors<br>
-### Parameters
-None
-### Returns
-true if successful, otherwise false
+>[void Off()](https://github.com/naylom/OilerLib/wiki/TheOiler.Off())
+
 ***
 
 > **void	AddMachine ( TargetMachineClass\* pMachine );**
