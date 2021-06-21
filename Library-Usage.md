@@ -71,19 +71,8 @@ This object is created but its use is optional. It is only needed if the machine
 ***
 > [bool			SetWorkPinMode ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetWorkPinMode-(-uint8_t-uiMode-))
 ## Query functions
-> **uint32_t		GetActiveTime ( void );**
-### Example
-```C++
-uint32_t ulActiveSecs = TheMachine.GetActiveTime ();     // Get time power has been on
-```
-### Description
-Returns the time, in seconds, that the machine has had powered turned on since this motors stopped oiling.
-### Parameters
-None
-### Returns
-Active time in secs since oiler stopped
+> [uint32_t		GetActiveTime ( void )](https://github.com/naylom/OilerLib/wiki/TheMachine.GetActiveTime-(-void-))
 ***
-
 > **uint32_t		GetWorkUnits ( void );**
 ### Example
 ```C++
