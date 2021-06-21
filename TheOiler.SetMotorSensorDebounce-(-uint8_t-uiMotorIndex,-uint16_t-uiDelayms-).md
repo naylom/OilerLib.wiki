@@ -8,7 +8,7 @@ if ( TheOiler.SetMotorSensorDebounce ( 1, 100 ) == false )
 }
 else
 {
-    // Set debounbce succeeded
+    // Set debounce succeeded
 }
 ```
 ### Description
