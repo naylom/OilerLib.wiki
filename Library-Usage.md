@@ -5,49 +5,20 @@ There are two precreated objects that the Library user can manipulate as follows
 The primary object of the Library. This exposes the following functions designed to be called by the library user:
 
 ## Operational functions
-
 ***
 >[bool On()](https://github.com/naylom/OilerLib/wiki/TheOiler.On())
 ***
-
 >[void Off()](https://github.com/naylom/OilerLib/wiki/TheOiler.Off())
-
 ***
-
 > [void AddMachine ( TargetMachine* pMachine)](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMachine-(-TargetMachineClass*-pMachine-))
-
 ***
-
 > [bool	AddMotor ( uint8_t uiPin1, uint8_t uiPin2, uint8_t uiPin3, uint8_t uiPin4, uint32_t ulSpeed, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMotor-(-uint8_t-uiPin1,-uint8_t-uiPin2,-uint8_t-uiPin3,-uint8_t-uiPin4,-uint32_t-ulSpeed,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
-
 ***
 > [bool	AddMotor ( uint8_t uiPin, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.bool-AddMotor-(-uint8_t-uiPin,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
-
 ***
-
 > [bool	SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlert-(-uint8_t-uiAlertPin,-uint32_t-uiAlertMultiple-))
 ***
-
-> **bool	SetAlertLevel ( uint8_t uiLevel );**
-### Example
-```C++
-if ( TheOiler.SetAlertLevel  ( LOW ) == false )
-{
-    // SetAlertLevel failed
-}
-else
-{
-    // Set Alert succeeded, will now signal LOW when in error state
-}
-```
-### Description
-Sets the level of the pin used to alert when oiling is delayed. If this is not called the default is HIGH.
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-| uiLevel | HIGH or LOW |
-### Returns
-true if successful, otherwise false
+> [bool	SetAlertLevel ( uint8_t uiLevel )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlertLevel-(-uint8_t-uiLevel-))
 ***
 
 > **void	SetMotorsBackward ( void );**
