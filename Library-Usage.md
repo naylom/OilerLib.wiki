@@ -5,21 +5,9 @@ There are two precreated objects that the Library user can manipulate as follows
 The primary object of the Library. This exposes the following functions designed to be called by the library user:
 
 ## Operational functions
-***
 
->**bool	On ();**
-### Example
-```C++
-if ( TheOiler.On() == true )
-{
-}
-```
-### Description
-This will start all added motors<br>
-### Parameters
-None
-### Returns
-true if successful, false otherwise
+***
+>[bool On()](https://github.com/naylom/OilerLib/wiki/TheOiler.On())
 ***
 
 > **void	Off ();**
