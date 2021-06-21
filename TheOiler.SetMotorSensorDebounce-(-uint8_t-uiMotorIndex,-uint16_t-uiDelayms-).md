@@ -12,7 +12,7 @@ else
 }
 ```
 ### Description
-Set the time in milliseconds that must occur between two signals from the motor output sensor of the specified motor in order for the signal to be counted. Note that motors are ordered in the sequence they are added, so motor index 0 is the first motor added and 1 is the second motor added etc.
+Set the time in milliseconds that must occur between two signals from the motor output sensor of the specified motor in order for the signal to be counted. Note that motors are ordered in the sequence they are added, so motor index 0 is the first motor added and 1 is the second motor added etc. If the value is not changed by using this function it defaults to 150ms.
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
