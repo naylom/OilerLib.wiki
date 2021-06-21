@@ -1,4 +1,4 @@
-tbd> **bool	SetMotorSensorDebounce ( uint8_t uiMotorIndex, uint16_t uiDelayms );**
+> **bool	SetMotorSensorDebounce ( uint8_t uiMotorIndex, uint16_t uiDelayms );**
 ### Example
 ```C++
 // Set the debounce threshold to 100 ms for the sensor associated with the second motor
