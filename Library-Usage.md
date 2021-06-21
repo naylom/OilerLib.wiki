@@ -6,7 +6,7 @@ The primary object of the Library. This exposes the following functions designed
 
 ## Operational functions
 ***
-> [bool On()](https://github.com/naylom/OilerLib/wiki/TheOiler.On())
+>[bool On()](https://github.com/naylom/OilerLib/wiki/TheOiler.On())
 ***
 > [void Off()](https://github.com/naylom/OilerLib/wiki/TheOiler.Off())
 ***
