@@ -54,19 +54,8 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [uint16_t	GetMotorWorkCount ( uint8_t uiMotorNum )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetMotorWorkCount-(-uint8_t-uiMotorNum-))
 ***
-> **uint32_t	GetTimeOilerIdle ( void );**
-### Example
-```C++
-uint32_t ulIdleSecs = TheOiler.GetTimeOilerIdle ();     // Get time Oiler has not been oiling
-```	
-### Description
-Get the time, in seconds, that the Oiler has been in Idle mode, i.e. all motors not running
-### Parameters
-None
-### Returns
-Time in seconds the Oiler has been idle 
+> [uint32_t	GetTimeOilerIdle ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetTimeOilerIdle-(-void-))
 ***
-
 > **uint32_t	GetTimeSinceMotorStarted ( uint8_t uiMotorIndex );**
 ### Example
 ```C++
