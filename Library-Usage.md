@@ -65,29 +65,8 @@ This object is created but its use is optional. It is only needed if the machine
 ***
 > [bool			SetActiveTimeTarget ( uint32_t ulTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActiveTimeTarget-(-uint32_t-ulTargetSecs-))
 ***
-> **bool			SetWorkTarget ( uint32_t ulTargetUnits );**
-### Example
-```C++
-// change the configuration of TheMachine to restart motors after 300 revs of spindle
-if ( TheMachine.SetWorkTarget ( 300 ) == true )
-{
-    // The configuration was accepted.
-}
-else
-{
-    // The configuration failed.
-}
-```	
-### Description
-This updates the configuration of TheMachine to a new work threshold
-### Parameters
-| Parameter | Description |
-|-----------|-------------| 
-|ulTargetUnits |new number of work units|
-### Returns
-true if successful, else false
+> [bool			SetWorkTarget ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetWorkTarget-(-uint32_t-ulTargetUnits-))
 ***
-
 > **bool			SetActivePinMode ( uint8_t uiMode );**
 ### Example
 ```C++
