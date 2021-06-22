@@ -21,6 +21,6 @@ Add details of a four pin stepper driver / motor used to pump oil. Tested with U
 | uiPin4 | digital pin number that connects to fourth stepper driver pin |
 | ulSpeed | speed signals sent to driver in 0.5 millisecond units. 800 seems to work well |
 | uiWorkPin | digital pin number of sensor that signals when this motor pumps oil |
-| uiWorkTarget | number of signals from sensor on uiWorkPin after which this motor should be paused, if not provided defaults to NUM_MOTOR_WORK_EVENTS |
+| uiWorkTarget | number of signals from sensor on uiWorkPin after which this motor should be paused, if not provided defaults to 1 |
 ### Returns
 true if successful, otherwise false
