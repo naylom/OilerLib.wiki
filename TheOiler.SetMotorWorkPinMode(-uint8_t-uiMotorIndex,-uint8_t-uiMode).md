@@ -12,7 +12,7 @@ else
 }
 ```
 ### Description
-This allows the user to set the mode of the pin associated with the specified motor to be set to INPUT or INPUT_PULLUP. The default is INPUT_PULLUP. If the user needs to change this then this call should be made prior to starting the Oiler (ie before calling TheOiler.On()).
+This allows the user to set the mode of the pin associated with the specified motor to be set to INPUT or INPUT_PULLUP. The default is INPUT. If the user needs to change this then this call should be made prior to starting the Oiler (ie before calling TheOiler.On()).
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
