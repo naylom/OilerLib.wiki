@@ -1,7 +1,7 @@
 > **bool	SetMotorWorkPinMode( uint8_t uiMotorIndex, uint8_t uiMode);**	
 ### Example
 ```C++
-// set the pin attached to the sensor used with motor 2 to INPUT_PULLUP
+// set the pin attached to the sensor used with motor 3 to INPUT_PULLUP
 if ( TheOiler.SetMotorWorkPinMode( 2, INPUT_PULLUP ) == false )
 {
     // SetMotorWorkPinMode failed
