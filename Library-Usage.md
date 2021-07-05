@@ -71,6 +71,8 @@ This object is created but its use is optional. It is only needed if the machine
 ***
 > [bool			SetActivePinMode ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActivePinMode-(-uint8_t-uiMode-))
 ***
+> [bool			SetActiveState ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActivePinMode-(-uint8_t-uiMode-))
+***
 > [bool			SetWorkPinMode ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetWorkPinMode-(-uint8_t-uiMode-))
 ## Query functions
 > [uint32_t		GetActiveTime ( void )](https://github.com/naylom/OilerLib/wiki/TheMachine.GetActiveTime-(-void-))
