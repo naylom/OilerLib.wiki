@@ -12,4 +12,4 @@ If a motor has still not met its target number of drips after uiAlertMultiple * 
 | uiAlertPin | digital pin number of pin that Oiler will set HIGH or LOW when alert state occurs, use NOT_A_PIN if not needed |
 |uiAlertMultiple  | Sets the threshold for an alert. If more than multiple * event that restarts pumps occurs generate alert |
 ### Returns
-true if successful, otherwise false
+nothing
