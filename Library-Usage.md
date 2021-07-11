@@ -54,6 +54,8 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	IsMotorRunning ( uint8_t uiMotorNum )](https://github.com/naylom/OilerLib/wiki/TheOiler.IsMotorRunning-(-uint8_t-uiMotorNum-))
 ***
+> [bool IsAlert ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.IsAlert())
+***
 > [uint16_t	GetMotorWorkCount ( uint8_t uiMotorNum )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetMotorWorkCount-(-uint8_t-uiMotorNum-))
 ***
 > [uint32_t	GetTimeOilerIdle ( void )](https://github.com/naylom/OilerLib/wiki/TheOiler.GetTimeOilerIdle-(-void-))
