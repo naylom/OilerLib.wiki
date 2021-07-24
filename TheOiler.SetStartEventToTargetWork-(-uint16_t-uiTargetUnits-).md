@@ -1,4 +1,4 @@
-> **bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits );**
+> **bool	SetStartEventToTargetWork ( uint16_t uiTargetUnits );**
 ### Example
 ```C++
 if ( TheOiler.SetStartEventToTargetWork ( 100 ) == false )
@@ -15,6 +15,6 @@ This requires that AddMachine has been executed before this call and that TheMac
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
-| ulTargetUnits | Number of work units to occur |
+| uiTargetUnits | Number of work units to occur |
 ### Returns
 true if successful, false otherwise
