@@ -32,7 +32,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	SetMotorWorkPinMode( uint8_t uiMotorIndex, uint8_t uiMode)](https://github.com/naylom/OilerLib/wiki/TheOiler.SetMotorWorkPinMode(-uint8_t-uiMotorIndex,-uint8_t-uiMode))
 ***
-> [bool	SetStartEventToTargetActiveTime ( uint32_t ulTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetActiveTime-(-uint32_t-ulTargetSecs-))
+> [bool	SetStartEventToTargetActiveTime ( uint16_t uiTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetActiveTime-(-uint16_t-uiTargetSecs-))
 ***
 > [bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetWork-(-uint32_t-ulTargetUnits-))
 ***
