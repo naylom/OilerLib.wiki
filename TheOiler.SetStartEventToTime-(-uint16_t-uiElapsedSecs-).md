@@ -1,8 +1,8 @@
-> **bool	SetStartEventToTime ( uint32_t ulElapsedSecs );**
+> **bool	SetStartEventToTime ( uint16_t uiElapsedSecs );**
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
-| ulTargetSecs | Number of seconds to elapse |
+| uiTargetSecs | Number of seconds to elapse after which idle motors should restart |
 ### Returns
 true if successful, false otherwise
 ## Query functions
