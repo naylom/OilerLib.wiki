@@ -1,4 +1,4 @@
-> **bool	SetStartEventToTargetActiveTime ( uint32_t ulTargetSecs );**
+> **bool	SetStartEventToTargetActiveTime ( uint16_t uiTargetSecs );**
 ### Example
 ```C++
 if ( TheOiler.SetStartEventToTargetActiveTime ( 60 ) == false )
@@ -15,6 +15,6 @@ This requires that AddMachine has been executed before this call and that TheMac
 ### Parameters
 | Parameter | Description |
 |-----------|-------------| 
-| ulTargetSecs | Number of seconds to elapse |
+| uiTargetSecs | Number of seconds to elapse |
 ### Returns
 true if successful, false otherwise
