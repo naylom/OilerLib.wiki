@@ -16,7 +16,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	AddMotor ( uint8_t uiPin, uint8_t uiWorkPin, uint8_t uiWorkTarget = NUM_MOTOR_WORK_EVENTS )](https://github.com/naylom/OilerLib/wiki/TheOiler.AddMotor-(-uint8_t-uiPin,-uint8_t-uiWorkPin,-uint8_t-uiWorkTarget-=-NUM_MOTOR_WORK_EVENTS-))
 ***
-> [void SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertMultiple )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlert-(-uint8_t-uiAlertPin,-uint32_t-uiAlertMultiple-))
+> [void SetAlert ( uint8_t uiAlertPin, uint32_t uiAlertThreshold )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlert-(-uint8_t-uiAlertPin,-uint32_t-uiAlertThreshold-))
 ***
 > [bool	SetAlertLevel ( uint8_t uiLevel )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetAlertLevel-(-uint8_t-uiLevel-))
 ***
