@@ -34,7 +34,7 @@ The primary object of the Library. This exposes the following functions designed
 ***
 > [bool	SetStartEventToTargetActiveTime ( uint16_t uiTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetActiveTime-(-uint16_t-uiTargetSecs-))
 ***
-> [bool	SetStartEventToTargetWork ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetWork-(-uint32_t-ulTargetUnits-))
+> [bool	SetStartEventToTargetWork ( uint16_t uiTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTargetWork-(-uint16_t-uiTargetUnits-))
 ***
 > [bool	SetStartEventToTime ( uint32_t ulElapsedSecs )](https://github.com/naylom/OilerLib/wiki/TheOiler.SetStartEventToTime-(-uint32_t-ulElapsedSecs-))
 ## Query functions
