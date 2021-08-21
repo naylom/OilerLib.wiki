@@ -15,7 +15,9 @@ The code implements the following objects
 * TargetMachine - this class represents the machine to be oiled and is optional. If used, it provides the Oiler class with the following information on the Target machine: it can report the amount of work done by the Target Machine (in the initial use case this will be revolutions of the lathe spindle), this can be used to start the oiler after so many revolutions. The other input is an indication that the lathe is powered on which also can be used by the Oiler to determine when oil should be delivered.
 
 Microcontroller environment
-This was developed for and tested on an arduino Uno. It was tested with a ULN2003 four pin stepper driver with a  28BYJ-48 stepper motor. Theprimary limitation is the number of pins on the Arduino Uno, if using 1 pin relays to drive dc motors it should be possible to run upto 6 such motors.
+
+This was developed for and tested on an arduino Uno. It was tested with a ULN2003 four pin stepper driver with a  28BYJ-48 stepper motor. The primary limitation is the number of pins on the Arduino Uno, if using 1 pin relays to drive dc motors it should be possible to run upto 6 such motors.
 
 Example code
+
 There are 4 example sketches demonstrating use of the library and its features.
