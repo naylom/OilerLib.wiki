@@ -67,10 +67,6 @@ This object is created but its use is optional. It is only needed if the machine
 ## Operational functions
 > [bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin )](https://github.com/naylom/OilerLib/wiki/TheMachine.AddFeatures-(-uint8_t-uiActivePin,-uint8_t-uiWorkPin,-uint8_t-uiActiveUnitTarget,-uint8_t-uiWorkUnitTarget-))
 ***
-> [bool			SetActiveTimeTarget ( uint32_t ulTargetSecs )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActiveTimeTarget-(-uint32_t-ulTargetSecs-))
-***
-> [bool			SetWorkTarget ( uint32_t ulTargetUnits )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetWorkTarget-(-uint32_t-ulTargetUnits-))
-***
 > [bool			SetActivePinMode ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActivePinMode-(-uint8_t-uiMode-))
 ***
 > [bool			SetActiveState ( uint8_t uiMode )](https://github.com/naylom/OilerLib/wiki/TheMachine.SetActiveState-(-uint8_t-uiState-))
