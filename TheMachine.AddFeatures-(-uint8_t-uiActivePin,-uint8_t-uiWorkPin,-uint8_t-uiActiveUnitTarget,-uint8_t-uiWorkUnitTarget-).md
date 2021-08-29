@@ -1,9 +1,8 @@
-> **bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin, uint8_t uiActiveUnitTarget, uint8_t uiWorkUnitTarget );**
+> **bool			AddFeatures ( uint8_t uiActivePin, uint8_t uiWorkPin );**
 ### Example
 ```C++
-// Configure TheMachine to get lathe power signal on Pin 2, revolution complete signal on Pin 3, if using lathe power restart motors after 60 seconds
-// if using lathe work, restart motors after 100 spindle revolutions
-if ( TheMachine.AddFeatures ( 2, 3, 60, 200 ) == true )
+// Configure TheMachine to get lathe power signal on Pin 2, revolution complete signal on Pin 3
+if ( TheMachine.AddFeatures ( 2, 3 ) == true )
 {
     // The configuration was accepted.
 }
@@ -20,7 +19,6 @@ This function should called successfully before calling TheOiler.AddMachine().
 |-----------|-------------| 
 |uiActivePin| digital pin that is HIGH when machine is powered on|
 |uiWorkPin| digital pin that pulses HIGH when work unit is done|
-|uiActiveUnitTarget| number of seconds of power after which machine is ready to be oiled|
-|uiWorkUnitTarget | number of units of work after which machine is ready to be oiled|
+
 ### Returns
 true if configuration accepted, else false
